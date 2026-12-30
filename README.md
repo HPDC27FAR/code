@@ -36,5 +36,3 @@ DEGRADED_READ_PATH=far ./build/run_proxy 127.0.0.1 50005
 # Terminal 4
 ./build/run_client config.ini
 ```
-
-At the client prompts, enter `0`, `0`, and `131072` to read 128 KiB from the start of D0. Once `FAR_STRIPE_READY` appears, press Ctrl+C in terminal 1 to stop D0. In terminal 4, enter `proxy 1 1` to issue one degraded read with D1 marked as slow.
