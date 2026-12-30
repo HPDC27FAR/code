@@ -1,0 +1,30 @@
+<clusters>
+  <cluster id="0" proxy="127.0.0.1:50005">
+    <datanodes>
+      <datanode uri="127.0.0.1:17600" />
+      <datanode uri="127.0.0.1:17601" />
+      <datanode uri="127.0.0.1:17602" />
+      <datanode uri="127.0.0.1:17603" />
+      <datanode uri="127.0.0.1:17604" />
+      <datanode uri="127.0.0.1:17605" />
+      <datanode uri="127.0.0.1:17606" />
+      <datanode uri="127.0.0.1:17607" />
+      <datanode uri="127.0.0.1:17608" />
+      <datanode uri="127.0.0.1:17609" />
+      <datanode uri="127.0.0.1:17610" />
+      <datanode uri="127.0.0.1:17611" />
+      <datanode uri="127.0.0.1:17612" />
+      <datanode uri="127.0.0.1:17613" />
+      <datanode uri="127.0.0.1:17614" />
+      <datanode uri="127.0.0.1:17615" />
+      <datanode uri="127.0.0.1:17616" />
+      <datanode uri="127.0.0.1:17617" />
+      <datanode uri="127.0.0.1:17618" />
+      <datanode uri="127.0.0.1:17619" />
+      <datanode uri="127.0.0.1:17620" />
+      <datanode uri="127.0.0.1:17621" />
+      <datanode uri="127.0.0.1:17622" />
+      <datanode uri="127.0.0.1:17623" />
+    </datanodes>
+  </cluster>
+</clusters>
